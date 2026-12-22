@@ -1,6 +1,5 @@
 
 import React, { useState } from 'react';
-
 import {
   Image,
   View,
@@ -14,6 +13,12 @@ import {
 import Header from './components/Header';
 import MenuDrawer from './components/MenuDrawer';
 import CustomButton from './components/CustomButton';
+import ServicesSection from './components/home/ServicesSection';
+import FeaturedProgramsSection from './components/home/FeaturedProgramsSection';
+import MembershipStepsSection from './components/home/MembershipStepsSection';
+import TalentHuntSection from './components/home/TalentHuntSection';
+import FAQSection from './components/home/FAQSection';
+import StudentAccountSection from './components/home/StudentAccountSection';
 
 export default function App() {
   const [menuVisible, setMenuVisible] = useState(false);
@@ -69,6 +74,14 @@ export default function App() {
             />
           </View>
         </View>
+         {/* Explore Services Section */}
+        <ServicesSection />
+        {/* Featured Programs Section */}
+        <FeaturedProgramsSection />
+        <MembershipStepsSection />
+        <TalentHuntSection />
+        <FAQSection />
+        <StudentAccountSection />
       </ScrollView>
     </SafeAreaView>
   );
