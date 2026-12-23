@@ -90,8 +90,8 @@ const styles = StyleSheet.create({
   },
 
   heading: {
-    fontSize: 50,
-    lineHeight: 50,
+    fontSize: 35,
+    lineHeight: 40,
     fontFamily: 'serif',
     color: '#FFFFFF',
     marginBottom: 12,

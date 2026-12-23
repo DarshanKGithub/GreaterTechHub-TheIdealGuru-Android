@@ -19,6 +19,7 @@ import MembershipStepsSection from './components/home/MembershipStepsSection';
 import TalentHuntSection from './components/home/TalentHuntSection';
 import FAQSection from './components/home/FAQSection';
 import StudentAccountSection from './components/home/StudentAccountSection';
+import Footer from './components/Footer';
 
 export default function App() {
   const [menuVisible, setMenuVisible] = useState(false);
@@ -82,6 +83,7 @@ export default function App() {
         <TalentHuntSection />
         <FAQSection />
         <StudentAccountSection />
+        <Footer />
       </ScrollView>
     </SafeAreaView>
   );

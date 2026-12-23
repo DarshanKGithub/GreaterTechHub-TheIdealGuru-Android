@@ -150,7 +150,7 @@ const styles = StyleSheet.create({
   },
 
   heading: {
-    fontSize: 40,
+    fontSize: 35,
     fontFamily: 'serif',
     color: '#25221F',
     marginBottom: 20,

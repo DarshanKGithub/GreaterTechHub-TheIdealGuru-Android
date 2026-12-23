@@ -128,8 +128,8 @@ const styles = StyleSheet.create({
   },
 
   heading: {
-    fontSize: 46,
-    lineHeight: 58,
+    fontSize: 35,
+    lineHeight: 40,
     fontFamily: 'serif',
     color: '#25221F',
     marginBottom: 16,

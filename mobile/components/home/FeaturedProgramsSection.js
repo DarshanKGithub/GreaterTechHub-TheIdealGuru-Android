@@ -146,14 +146,14 @@ const styles = StyleSheet.create({
   },
 
   heading: {
-    fontSize: 40,
+    fontSize: 35,
     fontFamily: 'serif',
     color: '#25221F',
-    marginBottom: 12,
+    marginBottom: 18,
   },
 
   subtitle: {
-    fontSize: 16,
+    fontSize: 15,
     color: '#77736D',
     lineHeight: 24,
     marginBottom: 22,
