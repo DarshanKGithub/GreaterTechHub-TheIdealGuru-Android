@@ -34,7 +34,7 @@ const membershipSteps = [
   },
 ];
 
-export default function MembershipStepsSection() {
+export default function MembershipStepsSection({ onStartRegistration }) {
   const { width } = useWindowDimensions();
 
   const isMobile = width < 700;
@@ -64,7 +64,7 @@ export default function MembershipStepsSection() {
 
         <Pressable
           style={styles.registrationButton}
-          onPress={() => console.log('Start registration')}
+          onPress={onStartRegistration}
         >
           <Text style={styles.registrationText}>
             Start registration ↗

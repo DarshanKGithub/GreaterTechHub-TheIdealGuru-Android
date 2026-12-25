@@ -71,7 +71,7 @@ const serviceCategories = [
   },
 ];
 
-export default function ServicesSection() {
+export default function ServicesSection({ onNavigate }) {
   const { width } = useWindowDimensions();
 
   const columns = width >= 900 ? 3 : width >= 600 ? 2 : 1;
@@ -84,7 +84,7 @@ export default function ServicesSection() {
       <View style={styles.headingRow}>
         <Text style={styles.heading}>Explore our services</Text>
 
-        <TouchableOpacity>
+        <TouchableOpacity onPress={() => onNavigate('All services')}>
           <Text style={styles.viewAll}>View all services ↗</Text>
         </TouchableOpacity>
       </View>
@@ -107,7 +107,7 @@ export default function ServicesSection() {
                 key={service}
                 style={styles.serviceRow}
                 activeOpacity={0.7}
-                onPress={() => console.log(service)}
+                onPress={() => onNavigate(service)}
               >
                 <Text style={styles.serviceText}>{service}</Text>
                 <Text style={styles.arrow}>↗</Text>

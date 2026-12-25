@@ -9,7 +9,7 @@ import {
   useWindowDimensions,
 } from 'react-native';
 
-export default function TalentHuntSection() {
+export default function TalentHuntSection({ onNavigate }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 750;
 
@@ -65,7 +65,7 @@ export default function TalentHuntSection() {
 
           <Pressable
             style={styles.button}
-            onPress={() => console.log('Explore competitions')}
+            onPress={onNavigate}
           >
             <Text style={styles.buttonText}>
               Explore competitions

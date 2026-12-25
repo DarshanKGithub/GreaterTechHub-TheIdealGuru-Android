@@ -27,7 +27,7 @@ const faqs = [
   },
 ];
 
-export default function FAQSection() {
+export default function FAQSection({ onSupportPress }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 750;
 
@@ -59,7 +59,7 @@ export default function FAQSection() {
         </Text>
 
         <Pressable
-          onPress={() => console.log('Find support')}
+          onPress={onSupportPress}
         >
           <Text style={styles.supportLink}>
             Find support ↗
