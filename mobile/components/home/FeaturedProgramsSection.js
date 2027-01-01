@@ -35,7 +35,7 @@ const programs = [
   },
 ];
 
-export default function FeaturedProgramsSection() {
+export default function FeaturedProgramsSection({ onNavigate }) {
   const { width } = useWindowDimensions();
 
   const columns = width >= 1100 ? 4 : width >= 650 ? 2 : 1;
@@ -80,7 +80,13 @@ export default function FeaturedProgramsSection() {
 
             <Pressable
               style={styles.programLink}
-              onPress={() => console.log(program.title)}
+              onPress={() =>
+                onNavigate(
+                  program.title === 'Career Counselling'
+                    ? 'Career counselling'
+                    : program.title
+                )
+              }
             >
               <Text style={styles.linkText}>
                 {program.link} ↗
@@ -103,7 +109,7 @@ export default function FeaturedProgramsSection() {
           </Text>
 
           <Pressable
-            onPress={() => console.log('Browse event tickets')}
+            onPress={() => onNavigate('Events')}
           >
             <Text style={styles.eventsLink}>
               Browse event tickets ↗

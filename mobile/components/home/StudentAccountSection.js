@@ -9,7 +9,7 @@ import {
   useWindowDimensions,
 } from 'react-native';
 
-export default function StudentAccountSection() {
+export default function StudentAccountSection({ onCreateAccount }) {
   const { width } = useWindowDimensions();
   const isMobile = width < 700;
 
@@ -45,7 +45,7 @@ export default function StudentAccountSection() {
         {/* Create Account Button */}
         <Pressable
           style={styles.button}
-          onPress={() => console.log('Create an account')}
+          onPress={onCreateAccount}
         >
           <Text style={styles.buttonText}>
             Create an account
